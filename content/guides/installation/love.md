@@ -49,7 +49,7 @@ Restart the terminal and then you'll be able to run LÖVE using the alias:
 
 
 ## Linux
-For Linux, installation can vary per flavour, so it's recommended to download the AppImage as this contains all the depencies required inside itself.   
+For Linux, installation can vary per flavour, so it's recommended to download the AppImage as this contains all the dependencies required inside itself.   
 Once you have the AppImage downloaded be sure to set the correct permissions first with:   
 `chmod a+x love-11.5-linux.AppImage` (change version to be the version you're using if needed)
 
